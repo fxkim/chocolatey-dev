@@ -4,7 +4,7 @@ choco install -y -f agentransack
 choco install -y -f aimp
 choco install -y -f azure-cli
 choco install -y -f azure-functions-core-tools
-choco install -y -f biwarden
+choco install -y -f bitwarden
 choco install -y -f brave
 choco install -y -f chocolateygui
 choco install -y -f curl
