@@ -23,6 +23,7 @@ choco install -y -f microsoftazurestorageexplorer
 choco install -y -f MobaXTerm
 choco install -y -f nircmd
 choco install -y -f notepad2
+choco install -y -f obsidian
 #choco install -y -f opera
 choco install -y -f paint.net
 choco install -y -f pdf24
